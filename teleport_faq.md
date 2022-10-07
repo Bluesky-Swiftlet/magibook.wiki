@@ -22,13 +22,13 @@
 <details>
 <summary>ケース1: スペース的に問題があります．</summary>
 
-![スペース的に駄目](/images/faq_no_satisfy_2.png)
+![スペース的に駄目](images/faq_no_satisfy_2.png)
 
 </details>
 <details>
 <summary>ケース2: スペースは問題ないですが内部実装的に駄目です．</summary>
 
-![実装的に駄目](/images/faq_no_satisfy_1.png)
+![実装的に駄目](images/faq_no_satisfy_1.png)
 
 </details>
 
@@ -44,8 +44,8 @@
 <details>
 <summary>ケース1: 透過ブロックに埋まった場合．</summary>
 
-![テレポート地点が透過で埋まっている状態](/images/faq_fill_with_glass.png)
-![プレイヤーも埋まります](/images/faq_in_glass.png)
+![テレポート地点が透過で埋まっている状態](images/faq_fill_with_glass.png)
+![プレイヤーも埋まります](images/faq_in_glass.png)
 
 ジャンプするなどすれば無事抜けられます．
 
@@ -53,7 +53,7 @@
 <details>
 <summary>ケース2: 不透過ブロックに埋まった場合．</summary>
 
-![テレポート地点が不透過で埋まっている状態](/images/faq_fill_with_stone.png)
+![テレポート地点が不透過で埋まっている状態](images/faq_fill_with_stone.png)
 
 プレイヤーが埋まると，周囲に空気ブロックがあれば押し出されます．ただしその間ダメージは食らいます．  
 空気ブロックがない場合は延々と埋まったままです．壊すなどしない限り解消されません．

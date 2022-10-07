@@ -8,7 +8,7 @@ MAGIBOOK内では`Teleport function`と記述された以降のページに記�
 
 v0.1.1時点のMAGIBOOKでは，テレポート機能は以下のように示されています:
 
-![MAGIBOOK:Teleport](/images/magibook_description.png)
+![MAGIBOOK:Teleport](images/magibook_description.png)
 
 ### テレポート地点の設定
 
@@ -19,7 +19,7 @@ v0.1.1時点のMAGIBOOKでは，テレポート機能は以下のように示さ
 - <span style="font-style: bold; color: purple">Owner: ~~~</span>という形で，設置者の名前が表示される
 - **チャンクローダーの機能を持つ**
 
-![テレポート地点](/images/teleport_object.png)
+![テレポート地点](images/teleport_object.png)
 
 また，既に設定されている状態で再度実行した場合，設置済みのオブジェクトを破壊し，現在地点に更新します．逆に，迂闊に変な場所で再設置してしまった場合，**容赦なく現在地点でテレポート地点を上書きする**ので注意してください．
 
@@ -31,15 +31,15 @@ v0.1.1時点のMAGIBOOKでは，テレポート機能は以下のように示さ
 - 現在の経験値Lvが10以上である
 - メインハンドにMAGIBOOKを所持している
 
-![テレポート条件](/images/teleport_inactive.png)
+![テレポート条件](images/teleport_inactive.png)
 
 この状態でスニークを押すと，**視程が著しく短くなる**暗闇状態と，**正常にチャージされている場合**1秒間隔で心音が発生するようになります．
 
-![テレポートチャージ中](/images/teleport_active.png)
+![テレポートチャージ中](images/teleport_active.png)
 
 この状態で5秒間，つまり心音が1秒間隔で5回聞こえるまで**動かない・ジャンプしない・ダメージを受けない**状態を維持することで，経験値Lvを10消費して設定したテレポート地点にテレポートします．
 
-![テレポート完了](/images/teleported.png)
+![テレポート完了](images/teleported.png)
 
 このテレポートではテレポート地点は消滅しません．そのため，レベルさえあれば再設置することなくいつでも同じ場所にテレポートできます．
 
@@ -54,11 +54,11 @@ v0.1.1時点のMAGIBOOKでは，テレポート機能は以下のように示さ
   - このうちメインハンド所持は，MAGIBOOKにアクセスするので自動的に満たしています
 - 現在の経験値Lvが20以上である
 
-![緊急状態](/images/severe_situation.png)
+![緊急状態](images/severe_situation.png)
 
 この状態でMAGIBOOKの<span style="text-decoration: underline; font-style: italic; color: #822">EMERGENCY TELEPORT!!!</span>を押下することで，**経験値Lvを全消費して**即時テレポートします．
 
-![緊急テレポート後](/images/emergency_teleport.png)
+![緊急テレポート後](images/emergency_teleport.png)
 
 緊急テレポートでは緊急時であることを想定してあるため，通常テレポートに加えて以下の効果が追加されます．
 
