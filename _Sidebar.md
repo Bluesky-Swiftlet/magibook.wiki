@@ -2,5 +2,5 @@
 - [[MAGIBOOKの作り方|make_magibook]]
 - [[MAGIBOOKの説明|what_magibook]]
 - **<span style="text-decoration: underline">Teleport function**</span>
-  - [[テレポート機能について|teleport/how2teleport]]
-  - [[想定される質問|teleport/teleport_faq]]
+  - [[テレポート機能について|how2teleport]]
+  - [[想定される質問|teleport_faq]]
