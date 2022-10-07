@@ -1,0 +1,6 @@
+- [ホーム](Home.md)
+- [MAGIBOOKの作り方](make_magibook.md)
+- [MAGIBOOKの説明](what_magibook.md)
+- **<span style="text-decoration: underline">Teleport function**</span>
+  - [テレポート機能について](teleport/how2teleport.md)
+  - [想定される質問](teleport/teleport_faq.md)
