@@ -14,8 +14,8 @@
 経験値をコストにクラフター生活をちょっと便利にする，様々な機能を提供する不思議な本です．  
 といいつつ，現状はテレポート機能しか提供してくれません．~~ケチですね．~~
 
-MAGIBOOKの作り方については→[**MAGIBOOKの作り方**](make_magibook.md)  
-MAGIBOOKで何ができるかについては→[**MAGIBOOKの説明**](what_magibook.md)
+MAGIBOOKの作り方については→[[MAGIBOOKの作り方|make_magibook]]  
+MAGIBOOKで何ができるかについては→[[MAGIBOOKの説明|what_magibook]]
 
 ### Wikiの対応バージョン
 
