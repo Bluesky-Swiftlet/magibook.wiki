@@ -6,7 +6,7 @@ MAGIBOOK内では`Teleport function`と記述された以降のページに記�
 
 ## MAGIBOOK内ではどんな感じ？
 
-v0.1.1時点のMAGIBOOKでは，テレポート機能は以下のように示されています:
+v0.1.2時点のMAGIBOOKでは，テレポート機能は以下のように示されています:
 
 ![MAGIBOOK:Teleport](images/magibook_description.png)
 

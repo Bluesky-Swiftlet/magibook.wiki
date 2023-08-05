@@ -9,7 +9,7 @@
 **MAGIBOOKって何？どうやって作るの？については[[MAGIBOOKの作り方|make_magibook]]を先に見てください．**
 
 MAGIBOOKは記入済みの本として提供されます．そのため，メインハンドに持って右クリックすることで中身を見ることができます．  
-v0.1.1現在，MAGIBOOKは1ページのみ持っており，開くと以下のような画面になります:
+v0.1.2現在，MAGIBOOKは1ページのみ持っており，開くと以下のような画面になります:
 
 ![MAGIBOOKメインページ](images/magibook_description.png)
 

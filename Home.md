@@ -19,8 +19,8 @@ MAGIBOOKで何ができるかについては→[[MAGIBOOKの説明|what_magibook
 
 ### Wikiの対応バージョン
 
-v0.1.1
-Last modified at 2022/10/7
+v0.1.2
+Last modified at 2023/8/5
 
 ## 作成者
 
